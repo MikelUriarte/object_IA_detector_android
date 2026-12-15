@@ -1,48 +1,43 @@
-AI Object Detector 📱🤖
+# AI Object Detector 📱🤖
 
-Android application for object detection using Artificial Intelligence.
+Aplicación Android para la detección de objetos mediante Inteligencia Artificial.
 
-📌 About the Project
+## 📌 Sobre el proyecto
 
-AI Object Detector is an Android application developed with Android Studio that aims to detect and identify objects using Artificial Intelligence.
+AI Object Detector es una aplicación Android desarrollada con Android Studio cuyo objetivo es detectar e identificar objetos mediante técnicas de Inteligencia Artificial.
 
-The project explores the integration of computer vision and AI technologies into mobile applications.
+Este proyecto explora la integración de tecnologías de visión artificial e inteligencia artificial en aplicaciones móviles.
 
-✨ Features
-AI-powered object detection.
-Android mobile application.
-Real-time object recognition (if supported by the current implementation).
-🛠️ Technologies
+## ✨ Características
 
-Technologies and libraries used in this project:
+- Detección de objetos mediante Inteligencia Artificial.
+- Aplicación móvil para Android.
+- Reconocimiento de objetos en tiempo real (si está disponible en la implementación actual).
 
-Android Studio
-Kotlin / Java
-Gradle
-Artificial Intelligence
-Computer Vision
-🚀 Getting Started
-Requirements
-Android Studio
-Android SDK
-Android device or emulator
-Installation
-Clone the repository:
-bash
-git clone https://github.com/MikelUriarte/object_IA_detector_android.git
+## 🛠️ Tecnologías utilizadas
 
-Open the project in Android Studio.
-Wait for Gradle synchronization.
-Connect an Android device or start an emulator.
-Run the application.
-📸 Screenshots
+Tecnologías y herramientas utilizadas en este proyecto:
 
-Screenshots of the application will be added here.
+- Android Studio
+- Kotlin / Java
+- Gradle
+- Inteligencia Artificial
+- Visión artificial (Computer Vision)
 
-👨‍💻 Author
+### Requisitos
 
-Mikel Uriarte
+- Android Studio.
+- Android SDK.
+- Dispositivo Android o emulador.
 
-GitHub: @MikelUriarte
+## 📸 Capturas de pantalla
 
-Developed as a personal Android and Artificial Intelligence project.
+Las capturas de pantalla de la aplicación se añadirán próximamente.
+
+## 👨‍💻 Autor
+
+**Mikel Uriarte**
+
+GitHub: [@MikelUriarte](https://github.com/MikelUriarte)
+
+Desarrollado como proyecto personal de Android e Inteligencia Artificial.
